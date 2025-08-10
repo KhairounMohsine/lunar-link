@@ -4,3 +4,4 @@
 - 2025-07-23: add initial project scaffold
 - 2025-07-25: update license headers
 - 2025-07-25: add opensea metadata fields
+- 2025-08-10: add collection config
