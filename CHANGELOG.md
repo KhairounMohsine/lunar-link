@@ -8,3 +8,4 @@
 - 2025-08-13: style landing page
 - 2025-08-15: style landing page
 - 2025-08-15: document deployment steps
+- 2025-08-15: fix nonce handling in mint
