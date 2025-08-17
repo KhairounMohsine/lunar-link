@@ -10,3 +10,4 @@
 - 2025-08-15: document deployment steps
 - 2025-08-15: fix nonce handling in mint
 - 2025-08-17: add pinata upload helper
+- 2025-08-17: add whitelist merkle verification
